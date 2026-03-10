@@ -1,0 +1,19 @@
+Git Cheat Sheet: Pushing Code from Scratch
+1. Navigate & InitializeFirst, open Git Bash and move into your project folder. This tells Git where to look for your code
+.Change Directory:--->cd "C:\Users\91889\OneDrive\Documents\Desktop\Java VS CODE\demo\src\main\java"
+Initialize Git:--->git init(Creates the hidden .git folder that tracks your changes.)
+2. Identity Setup
+Git needs to know who is making the changes. You only need to run these once on a new computer
+.Set Name:
+git config --global user.name "Pesala Surendra"
+Set Email:
+git config --global user.email "your-email@example.com"
+3. Connect to GitHub (Remote)
+Link your local folder to your online repository
+.Add Remote:
+git remote add origin https://github.com/surenderr2/Surendra_javatests.git
+(If you get an "already exists" error, it means the link is already set.)
+4. The "Push" WorkflowThese are the three commands you will use every time you have new code to save
+COMMANDS --->(add .)-->Stages all changes. It tells Git "include all these files in the next save."
+COMMANDS --->(git commit -m "Initial commit")->Commits the changes. It saves a snapshot of your code locally with a message.
+COMMANDS --->(git push -u origin master)-->Pushes the code. It sends your local snapshot to the GitHub server.
